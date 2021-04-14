@@ -1,0 +1,1 @@
+[How to build?](https://github.com/memediatek/memediatek/wiki/How-to-build)
